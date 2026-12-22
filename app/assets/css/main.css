@@ -1,0 +1,19 @@
+@import 'tailwindcss';
+@import '@fontsource-variable/public-sans';
+
+@theme {
+  --font-sans: 'Public Sans Variable', sans-serif;
+
+  --color-ink: #1c252e;
+  --color-muted: #919eab;
+  --color-sale: #ff5630;
+  --color-new: #00b8d9;
+
+  --shadow-card: 0 0 2px 0 rgb(145 158 171 / 0.2), 0 12px 24px -4px rgb(145 158 171 / 0.12);
+}
+
+@layer base {
+  button:not(:disabled) {
+    cursor: pointer;
+  }
+}
